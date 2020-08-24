@@ -1,6 +1,6 @@
 Ahora la Web App esta alojada en: [Sistema envios](https://sistemaenvios-dev-as.azurewebsites.net/)
 
-Para acceder a las herramientas de edicion, creacion, etc se necesita crear un usuario.
+Para acceder a las herramientas de edicion, etc se necesita crear un usuario.
 
 
 Esta es una demo en desarrollo.
